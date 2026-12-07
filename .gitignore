@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Django: local database with study participants' data
+db.sqlite3
+db.sqlite3-journal
+media/
+staticfiles/
+
+# Environment / secrets
+.env
+.venv/
+venv/
+env/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
